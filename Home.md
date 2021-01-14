@@ -52,11 +52,11 @@ Tarjan Algorithm is based on the following facts:
 ## Comparisons
 ### Shortest Path Comparison
 We ran shortest_path() from 0 to the average node (Example: in the 20,000 node graph, it runs from 0 to 10,000).
-![SPC](https://user-images.githubusercontent.com/74138342/104640274-f2a40380-56b0-11eb-85ef-4023ddde02c9.png)
+![image](https://user-images.githubusercontent.com/74138342/104644679-bffd0980-56b6-11eb-8798-3581e7d30b43.png)
 ### Connected Componnent Comparison
 We ran the connected_component() function only in python and java, we ran the program on the node with id = 0
 ![image](https://user-images.githubusercontent.com/74138342/104644352-58df5500-56b6-11eb-8c1c-89975793b534.png)
-### Connected Componnents Comparison
+### Connected Components Comparison
 We ran connected_components() for all the nodes in the graph
 ![image](https://user-images.githubusercontent.com/74138342/104644529-888e5d00-56b6-11eb-868c-2afd46be94fd.png)
 
