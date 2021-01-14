@@ -58,4 +58,5 @@ We ran the connected_component() function only in python and java, we ran the pr
 ![image](https://user-images.githubusercontent.com/74138342/104644352-58df5500-56b6-11eb-8c1c-89975793b534.png)
 ### Connected Componnents Comparison
 We ran connected_components() for all the nodes in the graph
-![CCSC](https://user-images.githubusercontent.com/74138342/104640939-cfc61f00-56b1-11eb-9bc7-6296099af122.png)
+![image](https://user-images.githubusercontent.com/74138342/104644529-888e5d00-56b6-11eb-868c-2afd46be94fd.png)
+
