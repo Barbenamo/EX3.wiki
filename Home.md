@@ -47,4 +47,4 @@ Tarjan Algorithm is based on the following facts:
 4. There is no back edge from one SCC to another (There can be cross edges, but cross edges will not be used while processing the graph).
 
 ## Classes Hierarchy
-
+![Untitled Diagram](https://user-images.githubusercontent.com/74138342/104132133-14854980-5384-11eb-8715-5caedef0fba3.jpg)
