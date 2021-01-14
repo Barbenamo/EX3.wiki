@@ -50,4 +50,8 @@ Tarjan Algorithm is based on the following facts:
 ![Untitled Diagram](https://user-images.githubusercontent.com/74138342/104132133-14854980-5384-11eb-8715-5caedef0fba3.jpg)
 
 ## Comparisons
+### Shortest Path Comparisons
+![SPC](https://user-images.githubusercontent.com/74138342/104640274-f2a40380-56b0-11eb-85ef-4023ddde02c9.png)
+### Connected Components Comparisons
+
 
