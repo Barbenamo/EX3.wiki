@@ -55,7 +55,7 @@ We ran shortest_path() from 0 to the average node (Example: in the 20,000 node g
 ![SPC](https://user-images.githubusercontent.com/74138342/104640274-f2a40380-56b0-11eb-85ef-4023ddde02c9.png)
 ### Connected Componnent Comparison
 We ran the connected_component() function only in python and java, we ran the program on the node with id = 0
-
+![image](https://user-images.githubusercontent.com/74138342/104644352-58df5500-56b6-11eb-8c1c-89975793b534.png)
 ### Connected Componnents Comparison
 We ran connected_components() for all the nodes in the graph
 ![CCSC](https://user-images.githubusercontent.com/74138342/104640939-cfc61f00-56b1-11eb-9bc7-6296099af122.png)
