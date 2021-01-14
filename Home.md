@@ -53,5 +53,4 @@ Tarjan Algorithm is based on the following facts:
 ### Shortest Path Comparisons
 ![SPC](https://user-images.githubusercontent.com/74138342/104640274-f2a40380-56b0-11eb-85ef-4023ddde02c9.png)
 ### Connected Components Comparisons
-
-
+![CCSC](https://user-images.githubusercontent.com/74138342/104640939-cfc61f00-56b1-11eb-9bc7-6296099af122.png)
