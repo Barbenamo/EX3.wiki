@@ -45,3 +45,6 @@ Tarjan Algorithm is based on the following facts:
 2. Strongly Connected Components form subtrees of the DFS tree.
 3. If we can find the head of such subtrees, we can print/store all the nodes in that subtree (including head) and that will be one SCC.
 4. There is no back edge from one SCC to another (There can be cross edges, but cross edges will not be used while processing the graph).
+
+## Classes Hierarchy
+
